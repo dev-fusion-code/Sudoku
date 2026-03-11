@@ -1,0 +1,11 @@
+# Ignore everything by default
+*
+
+# Allow specific files
+!sudoku.py
+!README.md
+!.gitignore
+
+# Ignore pycache
+__pycache__/
+*.pyc
